@@ -6,7 +6,6 @@
 const portfolioData = {
   /* ---------- Identity ---------- */
   name: 'Kim Philip Lonzame',
-  handle: 'kim',
   title: 'Full Stack Developer',
   roles: [
     'Full Stack Developer',
@@ -14,7 +13,8 @@ const portfolioData = {
     'Backend Developer',
     'Frontend Developer',
   ],
-  tagline: 'const kim_philip_lonzame = { developer: true, learner: true };',
+  photo: 'assets/640445867_17960412063052180_5411845088273176888_n.jpg',
+  summary: 'I build modern web applications with clean, efficient code and a focus on practical, real-world solutions.',
   email: 'kplonzame.10.2k09@gmail.com',
   location: 'Philippines',
   availability: 'available for opportunities',
@@ -108,23 +108,9 @@ const portfolioData = {
   contactQuote: "Let's build something amazing together.",
   contactSub: 'Eager to learn and contribute to meaningful projects. Open to opportunities and collaborations.',
   footerMeta: '© 2026 Kim Philip Lonzame — built with passion and code',
-
-  /* ---------- About code block ---------- */
-  aboutCode: [
-    { line: "interface Developer {", indent: 0 },
-    { line: "name: 'Kim Philip Lonzame';", indent: 1 },
-    { line: "role: 'Full Stack Developer';", indent: 1 },
-    { line: "experience: 'Entry Level';", indent: 1 },
-    { line: "stack: ['Laravel', 'PHP', 'HTML', 'CSS', 'Vanilla JS', 'NodeJS', 'Python', 'TypeScript', 'React', 'MySQL', 'Oracle']", indent: 1 },
-    { line: "passion: ['learning', 'building', 'growing'];", indent: 1 },
-    { line: "}", indent: 0 },
-    { line: "", indent: 0 },
-    { line: "// eager to launch my career", indent: 0 },
-  ],
 };
 
-/* Expose globally so other scripts can use it (robust across loading modes) */
+/* Expose globally so main.js can use it */
 if (typeof window !== 'undefined') {
   window.portfolioData = portfolioData;
-  if (window.TerminalEngine) window.TerminalEngine._data = portfolioData;
 }
