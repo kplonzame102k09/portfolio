@@ -69,7 +69,7 @@ const portfolioData = {
       blurb: 'Online on-the-job training finder platform that helps students discover and apply for OJT opportunities. Features company listings, application tracking, and student-employer matching.',
       tags: ['Laravel', 'PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript'],
       codeUrl: 'https://github.com/kplonzame102k09/website_ojtfinder',
-      demoUrl: '',
+      demoUrl: 'https://ojtfinder.42web.io',
     },
     {
       title: 'Digitech College Integrated Web Portal',
@@ -79,7 +79,7 @@ const portfolioData = {
       blurb: 'Comprehensive web portal for Digitech College featuring online enrollment, document requesting system, and grades viewing. Streamlines administrative processes for students and faculty.',
       tags: ['Laravel', 'PHP', 'MySQL', 'TailwindCSS', 'HTML', 'CSS'],
       codeUrl: 'https://github.com/kplonzame102k09/digitech',
-      demoUrl: '',
+      demoUrl: 'digitech-portal.freedev.app',
     },
   ],
 
@@ -89,7 +89,7 @@ const portfolioData = {
       marker: '→',
       date: '2025 - present',
       role: 'Full Stack Developer (Entry Level)',
-      company: 'Freelance / Personal Projects',
+      company: 'Projects',
       desc: 'Building practical web applications using Laravel PHP, React, and modern JavaScript. Focused on developing real-world projects to demonstrate full-stack capabilities and continuously expanding technical skills.',
     },
   ],
