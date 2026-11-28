@@ -79,7 +79,7 @@ const portfolioData = {
       blurb: 'Comprehensive web portal for Digitech College featuring online enrollment, document requesting system, and grades viewing. Streamlines administrative processes for students and faculty.',
       tags: ['Laravel', 'PHP', 'MySQL', 'TailwindCSS', 'HTML', 'CSS'],
       codeUrl: 'https://github.com/kplonzame102k09/digitech',
-      demoUrl: 'digitech-portal.freedev.app',
+      demoUrl: 'https://digitech-portal.freedev.app',
     },
   ],
 
