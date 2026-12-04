@@ -124,6 +124,29 @@
     if (more && data.socials?.github) more.href = data.socials.github;
   }
 
+  /* ---------- Certificates ---------- */
+  function renderCertificates() {
+    const grid = $('#certificateGrid');
+    if (!grid) return;
+
+    grid.innerHTML = (data.certificates || [])
+      .map(
+        (certificate) => `
+        <article class="certificate-card reveal">
+          <div class="certificate-meta">
+            <span class="certificate-badge">PDF</span>
+            <span>${esc(certificate.date)}</span>
+          </div>
+          <h3>${esc(certificate.title)}</h3>
+          <p>${esc(certificate.issuer)}</p>
+          <a class="certificate-link" href="${esc(certificate.file)}" target="_blank" rel="noopener">
+            View certificate <span>↗</span>
+          </a>
+        </article>`
+      )
+      .join('');
+  }
+
   /* ---------- Experience ---------- */
   function renderExperience() {
     const timeline = $('#timeline');
@@ -272,6 +295,7 @@
     renderAbout();
     renderSkills();
     renderProjects();
+    renderCertificates();
     renderExperience();
     renderContact();
     renderFooter();

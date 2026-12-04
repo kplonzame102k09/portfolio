@@ -83,6 +83,40 @@ const portfolioData = {
     },
   ],
 
+  /* ---------- Certificates ---------- */
+  certificates: [
+    {
+      title: 'Computer Hardware Basics',
+      issuer: 'Cisco Networking Academy',
+      date: 'Oct 2026',
+      file: 'assets/certificates/computer-hardware-basics.pdf',
+    },
+    {
+      title: 'Data Analytics Essentials',
+      issuer: 'Cisco Networking Academy',
+      date: 'Sep 2026',
+      file: 'assets/certificates/data-analytics-essentials.pdf',
+    },
+    {
+      title: 'HTML Essentials',
+      issuer: 'Cisco Networking Academy',
+      date: 'Sep 2026',
+      file: 'assets/certificates/html-essentials.pdf',
+    },
+    {
+      title: 'JavaScript Essentials 1',
+      issuer: 'Cisco Networking Academy',
+      date: 'Aug 2026',
+      file: 'assets/certificates/javascript-essentials-1.pdf',
+    },
+    {
+      title: 'Introduction to Cybersecurity',
+      issuer: 'Cisco Networking Academy',
+      date: 'Aug 2026',
+      file: 'assets/certificates/introduction-to-cybersecurity.pdf',
+    },
+  ],
+
   /* ---------- Experience ---------- */
   experience: [
     {
@@ -97,11 +131,11 @@ const portfolioData = {
   /* ---------- Contact channels ---------- */
   channels: [
     { label: 'email', value: 'kplonzame.10.2k09@gmail.com', href: 'mailto:kplonzame.10.2k09@gmail.com' },
-    { label: 'github', value: 'github.com/kplonzame102k09', href: 'https://github.com/kplonzame102k09' },
+    // { label: 'github', value: 'github.com/kplonzame102k09', href: 'https://github.com/kplonzame102k09' },
   ],
 
   socials: {
-    github: 'https://github.com/kplonzame102k09',
+    facebook: 'https://www.facebook.com/kimshin112123/',
     email: 'mailto:kplonzame.10.2k09@gmail.com',
   },
 

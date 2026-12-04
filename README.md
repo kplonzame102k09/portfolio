@@ -15,7 +15,7 @@ python3 -m http.server
 ```
 portfolio/
 ├── index.html     → page structure
-├── assets/        → profile photo
+├── assets/        → profile photo and certificate PDFs
 ├── css/style.css  → all styling
 ├── js/data.js     → your content (name, bio, skills, projects, links)
 └── js/main.js     → renders content and handles navigation
